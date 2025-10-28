@@ -5,7 +5,6 @@ import org.junit.Test;
 
 public class CalendarTest {
 
-```
 @Test
 public void testAddMeeting_holiday() {
     Calendar calendar = new Calendar();

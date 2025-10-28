@@ -58,7 +58,6 @@ public class Meeting {
 		this.start=start;
 		this.end=end;
 	}
-	
 	/**
 	 * More detailed constructor
 	 * @param month - The month of the meeting (1-12).
@@ -166,5 +165,13 @@ public class Meeting {
 	public void setDescription(String description) {
 		this.description = description;
 	}
-
+	public String getTitle() {
+	    return description;
+	}
+	public int getStartHour() {
+	    return start;
+	}
+	public int getEndHour() {
+	    return end;
+	}
 }
